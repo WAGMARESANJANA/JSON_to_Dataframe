@@ -1,0 +1,2 @@
+order_id,total,items,customer_id
+O-9001,1299.5,"[{'sku': 'MOB-01', 'qty': 1, 'price': 999.5}, {'sku': 'CASE-05', 'qty': 1, 'price': 300.0}]",101

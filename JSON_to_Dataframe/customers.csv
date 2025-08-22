@@ -1,0 +1,3 @@
+id,contacts,orders,name.first,name.last
+101,"[{'type': 'email', 'value': 'asha@example.com'}, {'type': 'phone', 'value': '+91-90000-11111'}]","[{'order_id': 'O-9001', 'total': 1299.5, 'items': [{'sku': 'MOB-01', 'qty': 1, 'price': 999.5}, {'sku': 'CASE-05', 'qty': 1, 'price': 300.0}]}]",Asha,Kumar
+102,"[{'type': 'email', 'value': 'raj@example.com'}]",[],Raj,Singh
